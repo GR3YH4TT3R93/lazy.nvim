@@ -100,3 +100,26 @@
 ---@field url? string
 ---@field dir? string
 ---@field spec LazyPlugin
+
+---@class LazyConfig
+---@field root? string
+---@field defaults? table
+---@field spec? LazySpec
+---@field local_spec? boolean
+---@field lockfile? string
+---@field concurrency? number
+---@field git? table
+---@field pkg? table
+---@field rocks? table
+---@field dev? {path: string|fun(plugin: LazyPlugin): string, patterns: string[], fallback: boolean}
+---@field install? table
+---@field ui? table
+---@field headless? table
+---@field diff? table
+---@field checker? table
+---@field change_detection? table
+---@field performance? table
+---@field readme? table
+---@field state? string
+---@field profiling? table
+---@field debug? boolean
